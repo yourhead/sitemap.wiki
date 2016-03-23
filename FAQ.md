@@ -1,7 +1,4 @@
 
-
-### You will need the email you used to register the program -- All of your esellerate and loghound purchase serial numbers will be resent to you.
- 
 ### What are the various output modes
 
 You can output the SiteMap in three different formats:
